@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Release",
+  "command": "/opt/homebrew/opt/llvm@21/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -O3 -DNDEBUG -std=c++23 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded @CMakeFiles/lib.dir/tape-library/src/tape.cpp.o.modmap -o CMakeFiles/lib.dir/tape-library/src/tape.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/tape.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/tape.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Release/CMakeFiles/lib.dir/tape-library/src/tape.cpp.o"
+},
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Release",
+  "command": "/opt/homebrew/opt/llvm@21/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/test -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -isystem /opt/homebrew/include -O3 -DNDEBUG -std=c++23 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded @CMakeFiles/tests.dir/test/simple.cpp.o.modmap -o CMakeFiles/tests.dir/test/simple.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/test/simple.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/test/simple.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Release/CMakeFiles/tests.dir/test/simple.cpp.o"
+}
+]

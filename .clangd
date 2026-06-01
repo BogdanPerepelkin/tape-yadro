@@ -1,0 +1,17 @@
+CompileFlags:
+  CompilationDatabase: build/
+
+
+Diagnostics:
+  UnusedIncludes: None
+  ClangTidy:
+    Remove: ["*"] # Disable all tidy checks by default to reduce noise
+
+
+InlayHints:
+  Enabled: Yes
+  ParameterNames: Yes
+  DeducedTypes: Yes
+
+Hover:
+  ShowAKA: Yes

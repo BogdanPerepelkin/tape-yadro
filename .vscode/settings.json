@@ -1,0 +1,69 @@
+{
+    // Clangd configuration for C++ IntelliSense
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/build/Default-Debug",
+        "--background-index",
+        "--clang-tidy",
+        "--completion-style=detailed",
+        "--header-insertion=iwyu",
+        "--pch-storage=memory"
+    ],
+    // Disable Copilot for C++ to keep only clangd hints
+    "github.copilot.enable": {
+        "*": true,
+        "cpp": false,
+        "c": false
+    },
+    "editor.inlineSuggest.enabled": false,
+    // Disable C++ extension IntelliSense (use clangd instead)
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.autocomplete": "disabled",
+    // CMake settings
+    "cmake.configureOnOpen": true,
+    "cmake.buildDirectory": "${workspaceFolder}/build/${presetName}",
+    // File associations
+    "files.associations": {
+        "*.h": "cpp",
+        "*.hpp": "cpp"
+    },
+    "files.autoSave": "onFocusChange",
+    "editor.fontFamily": "'JetBrains Mono', 'Menlo', 'Monaco', 'Courier New', monospace",
+    "editor.fontWeight": "450",
+    "workbench.colorTheme": "Visual Studio 2017 Light - C++",
+    "editor.semanticTokenColorCustomizations": {
+        "rules": {
+            "class": "#008080",
+            "type": "#008080",
+            "struct": "#008080",
+            "function": "#00627A",
+            "method": "#00627A",
+            "variable.static": "#871094",
+            "variable.member": "#871094",
+            "property": "#871094",
+            "parameter": "#000000",
+            "variable": "#000000",
+            "namespace": "#000000",
+            "keyword": "#0033B3"
+        }
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "keyword",
+                    "keyword.control",
+                    "keyword.operator.cast",
+                    "keyword.operator.new",
+                    "keyword.operator.delete",
+                    "storage.type",
+                    "storage.modifier",
+                    "variable.language",
+                    "constant.language"
+                ],
+                "settings": {
+                    "foreground": "#0033B3"
+                }
+            }
+        ]
+    }
+}

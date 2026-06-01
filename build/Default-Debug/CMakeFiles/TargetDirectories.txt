@@ -1,0 +1,5 @@
+/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/lib.dir
+/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/tests.dir
+/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/tape-app.dir
+/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/edit_cache.dir
+/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/rebuild_cache.dir

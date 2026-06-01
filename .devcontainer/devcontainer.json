@@ -1,0 +1,35 @@
+{
+  "name": "C++ clang-21 YAC",
+  "image": "ghcr.io/cpp-kt/ubuntu:clang-21",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "llvm-vs-code-extensions.vscode-clangd",
+        "moxer.jetbrains-new-ui"
+      ],
+      "settings": {
+        "cmake.cmakePath": "/usr/bin/cmake",
+        "cmake.configureOnOpen": true,
+        "C_Cpp.intelliSenseEngine": "disabled",
+        "C_Cpp.autocomplete": "disabled",
+        "clangd.arguments": [
+          "--background-index",
+          "--clang-tidy",
+          "--completion-style=detailed",
+          "--header-insertion=iwyu",
+          "--log=verbose"
+        ]
+      }
+    }
+  },
+  "postCreateCommand": "cmake --preset Default-Debug",
+  "mounts": [ 
+    "source=vscode-commandhistory,target=/root/.bash_history,type=volume",
+    "source=vscode-clangd-bin,target=/root/.vscode-server/data/User/globalStorage/llvm-vs-code-extensions.vscode-clangd,type=volume"
+  ],
+  "remoteUser": "root"
+  // "workspaceFolder": "/workspaces/ct-dance/adv-cpp/lab-4/vs-async-runtime"
+  // "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}"
+}

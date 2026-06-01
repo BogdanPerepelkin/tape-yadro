@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug",
+  "command": "/usr/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -std=c++2b -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded -o CMakeFiles/lib.dir/tape-library/src/sorter.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/sorter.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/sorter.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/lib.dir/tape-library/src/sorter.cpp.o"
+},
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug",
+  "command": "/usr/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -std=c++2b -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded -o CMakeFiles/lib.dir/tape-library/src/tape-impl.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/tape-impl.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/tape-impl.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/lib.dir/tape-library/src/tape-impl.cpp.o"
+},
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug",
+  "command": "/usr/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -std=c++2b -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded -o CMakeFiles/lib.dir/tape-library/src/tape.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/tape.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/tape.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/lib.dir/tape-library/src/tape.cpp.o"
+},
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug",
+  "command": "/usr/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -std=c++2b -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded -o CMakeFiles/lib.dir/tape-library/src/utils.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/utils.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/src/utils.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/lib.dir/tape-library/src/utils.cpp.o"
+},
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug",
+  "command": "/usr/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/test -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -isystem /opt/homebrew/include -std=c++2b -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded -o CMakeFiles/tests.dir/test/simple.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/test/simple.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/test/simple.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/tests.dir/test/simple.cpp.o"
+},
+{
+  "directory": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug",
+  "command": "/usr/bin/clang++ -I/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/tape-library/include -std=c++2b -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -stdlib=libc++ -Wall -Wextra -Wno-self-move -pedantic -Wold-style-cast -Wextra-semi -Woverloaded-virtual -Wzero-as-null-pointer-constant -Wimplicit-fallthrough -Wshadow-uncaptured-local -Wloop-analysis -Wno-self-assign-overloaded -o CMakeFiles/tape-app.dir/main.cpp.o -c /Users/bogdan/ct-dance/stagca/yadro/tape-yadro/main.cpp",
+  "file": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/main.cpp",
+  "output": "/Users/bogdan/ct-dance/stagca/yadro/tape-yadro/build/Default-Debug/CMakeFiles/tape-app.dir/main.cpp.o"
+}
+]

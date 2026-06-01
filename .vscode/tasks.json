@@ -1,0 +1,93 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Configure Default-Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--preset",
+        "Default-Debug"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      }
+    },
+    {
+      "label": "Build Default-Debug",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--build",
+        "build/Default-Debug"
+      ],
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "dependsOn": "Configure Default-Debug"
+    },
+    {
+      "label": "Configure Default-Release",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--preset",
+        "Default-Release"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build Default-Release",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--build",
+        "build/Default-Release"
+      ],
+      "problemMatcher": ["$gcc"],
+      "group": "build",
+      "dependsOn": "Configure Default-Release"
+    },
+    {
+      "label": "Configure Default-SanitizedDebug",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--preset",
+        "Default-SanitizedDebug"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build Default-SanitizedDebug",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--build",
+        "build/Default-SanitizedDebug"
+      ],
+      "problemMatcher": ["$gcc"],
+      "group": "build",
+      "dependsOn": "Configure Default-SanitizedDebug"
+    },
+    {
+      "label": "Run tests (Debug)",
+      "type": "shell",
+      "command": "./build/Default-Debug/tests",
+      "dependsOn": "Build Default-Debug",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run tape-app --help",
+      "type": "shell",
+      "command": "./build/Default-Debug/tape-app",
+      "args": ["--help"],
+      "dependsOn": "Build Default-Debug",
+      "problemMatcher": []
+    }
+  ]
+}
